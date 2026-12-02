@@ -107,6 +107,8 @@
                                 </div>
                             {% endfor %}
                         </div>
+                        {% comment %}
+                        Rate tables are kept in the package data but temporarily hidden from the public detail page.
                         {% if package_pricing_table_html %}
                             <div class="nina-rate-table-wrap mt-5">
                                 <p class="nina-rate-table-title">Rate Table</p>
@@ -115,16 +117,7 @@
                                 </div>
                             </div>
                         {% endif %}
-                    </article>
-                {% elif package_pricing_table_html %}
-                    <article class="rounded-2xl border border-gray-200 bg-white p-6 sm:p-7 shadow-sm">
-                        <h2 class="text-2xl font-bold text-[#0f2f5f]">Availability & Rates</h2>
-                        <p class="mt-2 text-sm text-gray-600">Rates vary by travel period and room plan.</p>
-                        <div class="nina-rate-table-wrap mt-5">
-                            <div class="nina-rate-table-content">
-                                {{ package_pricing_table_html|safe }}
-                            </div>
-                        </div>
+                        {% endcomment %}
                     </article>
                 {% endif %}
 
