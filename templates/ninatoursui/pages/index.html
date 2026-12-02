@@ -97,15 +97,10 @@
                             <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1200&q=80" alt="Travel destination" class="package-media">
                         {% endif %}
                         <span class="package-chip">{{ pkg.category|default:"Travel Package" }}</span>
-                        <div class="package-overlay">
-                            <div>
-                                <h3>{{ pkg.title }}</h3>
-                                <p class="package-location">{{ pkg.location|default:"Destination details available" }}</p>
-                            </div>
-                         
-                        </div>
                     </div>
                     <div class="package-content">
+                        <h3 class="package-title">{{ pkg.title }}</h3>
+                        <p class="package-location">{{ pkg.location|default:"Destination details available" }}</p>
                         <p class="package-meta">{{ pkg.duration|default:"Flexible duration" }}</p>
                         <div class="package-footer">
                             {% if selected_market == 'local' %}
