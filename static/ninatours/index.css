@@ -642,8 +642,11 @@ h6 {
 }
 
 .package-card {
-    flex: 0 0 clamp(340px, 42vw, 520px);
+    flex: 0 0 clamp(300px, 30vw, 380px);
     scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    min-height: 430px;
     border: 1px solid rgba(218, 23, 110, 0.17);
     border-radius: 1.25rem;
     overflow: hidden;
@@ -832,12 +835,19 @@ h6 {
 
 .package-media-wrap {
     position: relative;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
 }
 
 .package-media {
     width: 100%;
-    height: 185px;
+    height: 100%;
     object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.package-card:hover .package-media {
+    transform: scale(1.04);
 }
 
 .package-chip {
@@ -902,6 +912,9 @@ h6 {
 }
 
 .package-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
     padding: 0.95rem 1rem 1rem;
 }
 
@@ -919,15 +932,19 @@ h6 {
 }
 
 .package-footer {
-    margin-top: 0.8rem;
+    margin-top: auto;
+    padding-top: 1rem;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 0.75rem;
 }
 
 .package-price {
+    min-width: 0;
     font-size: 0.9rem;
     font-weight: 700;
+    line-height: 1.35;
     color: #0f172a;
 }
 
@@ -941,6 +958,7 @@ h6 {
     padding: 0.4rem 0.8rem;
     font-size: 0.82rem;
     font-weight: 800;
+    white-space: nowrap;
 }
 
 .package-link:hover {
@@ -972,7 +990,7 @@ h6 {
     }
 
     .package-card {
-        flex-basis: clamp(320px, 70vw, 470px);
+        flex-basis: clamp(320px, 42vw, 420px);
     }
 
     .cta-panel {
