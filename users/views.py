@@ -8,6 +8,7 @@ from django.utils import timezone
 from django_ratelimit.core import is_ratelimited
 
 from adminside.models import CareerJob, Hotel, Package, PackageHotelOption
+from adminside.partner_logos import PARTNER_LOGOS
 
 from .forms import (
     CareerApplicationForm,
@@ -151,7 +152,7 @@ def corporate_view(request):
     else:
         form = CorporateInquiryForm()
 
-    return render(request, "ninatoursui/pages/corporate.html", {"form": form})
+    return render(request, "ninatoursui/pages/corporate.html", {"form": form, "partner_logos": PARTNER_LOGOS})
 
 
 def inquiry_success_view(request):

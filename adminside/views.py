@@ -6,6 +6,7 @@ from users.forms import CareerApplicationForm
 from users.testimonials import get_student_testimonials
 
 from .models import CareerJob, Destination, Hotel, Package
+from .partner_logos import PARTNER_LOGOS
 
 
 def _resolve_market(request):
@@ -227,7 +228,7 @@ def hotels(request):
 
 
 def about(request):
-    return render(request, 'ninatoursui/pages/aboutus.html')
+    return render(request, 'ninatoursui/pages/aboutus.html', {"partner_logos": PARTNER_LOGOS})
 
 
 def admin_tutorial(request):
