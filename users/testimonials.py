@@ -2,7 +2,8 @@ CURATED_STUDENT_TESTIMONIALS = [
     {
         "name": "Braeburn Group of International Schools",
         "source_url": "https://braesidelv.braeburn.com/",
-        "organization": "World Scholars & School Groups",
+        "organization": "Braeburn Group of International Schools",
+        "logo_url": "https://braesidelv.braeburn.com/wp-content/uploads/sites/4/2025/03/Braeburn-White-Logos_0007_Braeside-Lavington-logo-horizontal.png",
         "program": "Global Rounds",
         "rating": "5.0",
         "quote": (
@@ -14,7 +15,8 @@ CURATED_STUDENT_TESTIMONIALS = [
     {
         "name": "Braeburn Group of International Schools",
         "source_url": "https://braesidelv.braeburn.com/",
-        "organization": "World Scholars Delegation",
+        "organization": "Braeburn Group of International Schools",
+        "logo_url": "https://braesidelv.braeburn.com/wp-content/uploads/sites/4/2025/03/Braeburn-White-Logos_0007_Braeside-Lavington-logo-horizontal.png",
         "program": "Global Rounds",
         "rating": "5.0",
         "quote": (
@@ -26,7 +28,8 @@ CURATED_STUDENT_TESTIMONIALS = [
     {
         "name": "Braeburn Group of International Schools",
         "source_url": "https://braesidelv.braeburn.com/",
-        "organization": "Tournament of Champions",
+        "organization": "Braeburn Group of International Schools",
+        "logo_url": "https://braesidelv.braeburn.com/wp-content/uploads/sites/4/2025/03/Braeburn-White-Logos_0007_Braeside-Lavington-logo-horizontal.png",
         "program": "USA Trip",
         "rating": "5.0",
         "quote": (
