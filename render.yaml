@@ -4,7 +4,7 @@ services:
     env: python
     region: frankfurt
     plan: starter
-    branch: main4
+    branch: future
     buildCommand: |
       echo "🚀 Starting nina build process..."
       pip install --upgrade pip
